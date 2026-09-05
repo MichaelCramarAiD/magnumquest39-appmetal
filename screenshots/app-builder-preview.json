@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "artAid",
+      "hasCanvas": false,
+      "bodyTextLen": 378,
+      "bodyTextHash": "cd1fb352d354395d690a353bec64b7bb42d7fec43b266797b5b84fef258c5bdf",
+      "bodyTextPrefix": "aA Чат Код Стол Торг Rust Узлы Конфиг artAid локальный контур Wi",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "artAid",
+      "hasCanvas": false,
+      "bodyTextLen": 258,
+      "bodyTextHash": "4691e3a331d9481603b1954cadb9e2b20d2aecc5789eb48c69b9484c4afed73e",
+      "bodyTextPrefix": "artAid Win11 POCO Чат Команды идут в локальные модули. Свободный",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

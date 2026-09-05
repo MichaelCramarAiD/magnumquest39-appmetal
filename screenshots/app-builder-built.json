@@ -1,0 +1,42 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "ГибМастер",
+      "hasCanvas": false,
+      "bodyTextLen": 1657,
+      "bodyTextHash": "7ab1ad6d4bd56a2796af73384acda027cab4f36316fafe277b5911ce5cf56b01",
+      "bodyTextPrefix": "ЛИСТОГИБ · РАЗВЁРТКА ГибМастер Загрузите фото профиля или чертеж",
+      "horizontalOverflow": false,
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOrigin"
+      ],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "ГибМастер",
+      "hasCanvas": false,
+      "bodyTextLen": 1657,
+      "bodyTextHash": "7ab1ad6d4bd56a2796af73384acda027cab4f36316fafe277b5911ce5cf56b01",
+      "bodyTextPrefix": "ЛИСТОГИБ · РАЗВЁРТКА ГибМастер Загрузите фото профиля или чертеж",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: console/page errors appeared (1)"
+  ]
+}
